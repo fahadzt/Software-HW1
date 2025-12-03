@@ -1,0 +1,10 @@
+Bug ID: 606522
+Summary (Title): Feature Request: reader mode (like Safari 5)
+Product: Firefox
+Component: General
+Status: RESOLVED FIXED
+Reported: 2010-10-07
+Reporter: John Daggett
+Assigned To: Jonathan Kew
+Description (initial):
+Feature request to implement a “Reader Mode” in Firefox, similar to Safari 5’s feature that extracts main content from pages and presents them in a simplified view.
